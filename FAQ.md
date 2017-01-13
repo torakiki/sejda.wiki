@@ -2,7 +2,7 @@
 
 ## What is Sejda? 
 
-Sejda is a PDF document manipulation API. It can merge, split, compress, crop, rotate, watermark PDF documents. See [complete list of tasks](https://github.com/torakiki/sejda/wiki/Tasks).
+Sejda is an open source task oriented PDF editor and SDK library. It can merge, split, compress, crop, rotate, watermark PDF documents. See [complete list of tasks](https://github.com/torakiki/sejda/wiki/Tasks).
 
 ## How do I use Sejda?
 
