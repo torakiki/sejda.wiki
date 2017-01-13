@@ -18,7 +18,7 @@ A basic usage example:
 
 Sejda AGPL license is for developers who share the entire application source code with the open-source community as free software under an AGPL compatible license.
 
-As soon as you want to use Sejda in a closed source, proprietary environment, you have to purchase a commercial license. [Pricing and plans](http://www.sejda.org/pricing)
+As soon as you want to use Sejda in a closed source, proprietary environment, you have to purchase a commercial license.
 
 ## Does Sejda implement the PDF specification?
 
