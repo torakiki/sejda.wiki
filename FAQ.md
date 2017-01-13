@@ -4,11 +4,15 @@
 
 Sejda is a PDF document manipulation API. It can merge, split, compress, crop, rotate, watermark PDF documents. See [complete list of tasks](https://github.com/torakiki/sejda/wiki/Tasks).
 
-## How to use Sejda
+## How do I use Sejda?
 
 `sejda-console` is a command line tool that can be used directly from the terminal or from your own code.
 
 `sejda-console` works on Windows, Linux and Mac. It is written in Java and requires a `JRE` to be installed on the machine.
+
+A basic usage example: 
+
+`$> bin/sejda-console merge -f a.pdf -f b.pdf -o merged.pdf`
 
 ## Is Sejda free?
 
