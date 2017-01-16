@@ -19,7 +19,7 @@ Add the Sejda library dependency to your Maven project:
 
 ```
 <properties>
-	<sejda.version>2.13</sejda.version>
+	<sejda.version>3.0.0.M1-SNAPSHOT</sejda.version>
 </properties>
 
 <!-- sejda is hosted on bintray -->
