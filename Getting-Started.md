@@ -48,7 +48,8 @@ We'll next write a simple class that splits a PDF document by text.
 public final class SampleCode {
 
   public static void main(String[] args) {
-    TopLeftRectangularBox textArea = new TopLeftRectangularBox(10, 20, 300, 400);
+    int top = 10, left = 20, width = 300, height = 400;
+    TopLeftRectangularBox textArea = new TopLeftRectangularBox(top, left, width, height);
     SplitByTextContentParameters params = new SplitByTextContentParameters(textArea);
     params.addSource(PdfFileSource.newInstanceNoPassword(new File("/Users/edi/Desktop/input.pdf")));
     params.setOutput(new DirectoryTaskOutput(new File("/Users/edi/Desktop")));
