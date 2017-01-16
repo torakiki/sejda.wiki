@@ -60,5 +60,5 @@ public final class SampleCode {
 }
 ```
 
-A complete example project can be found in GitHub https://github.com/torakiki/sejda/tree/master/sejda-example
+A complete sample project can be found in GitHub https://github.com/ediweissmann/sejda-java-api-example
 
