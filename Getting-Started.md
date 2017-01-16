@@ -7,7 +7,7 @@ wget https://github.com/torakiki/sejda/releases/download/v2.13/sejda-console-2.1
 # Unzip
 unzip sejda-console-2.13-bin.zip
 
-# Run your first PDF task
+# Merge 2 PDF documents
 ./sejda-console-2.13/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
 ```
 
@@ -22,7 +22,7 @@ Add the Sejda library dependency to your Maven project:
 	<sejda.version>2.13</sejda.version>
 </properties>
 
-<!-- sejda on bintray -->
+<!-- sejda is hosted on bintray -->
 <repositories>
 	<repository>
 		<id>bintray sejda</id>
