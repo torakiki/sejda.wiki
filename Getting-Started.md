@@ -31,14 +31,14 @@ Add the Sejda library dependency to your Maven project:
 </repositories>
 
 <dependency>
-	<groupId>org.sejda</groupId>
-	<artifactId>sejda-core</artifactId>
-	<version>${sejda.version}</version>
+  <groupId>org.sejda</groupId>
+  <artifactId>sejda-sambox</artifactId>
+  <version>${sejda.version}</version>
 </dependency>
 <dependency>
-	<groupId>org.sejda</groupId>
-	<artifactId>sejda-sambox</artifactId>
-	<version>${sejda.version}</version>
+  <groupId>org.sejda</groupId>
+  <artifactId>sejda-icepdf</artifactId>
+  <version>${sejda.version}</version>
 </dependency>
 ```
 
