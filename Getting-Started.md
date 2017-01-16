@@ -1,6 +1,17 @@
 # Getting started with sejda-console
 
-`TODO`
+```
+# Download sejda-console
+wget https://github.com/torakiki/sejda/releases/download/v2.13/sejda-console-2.13-bin.zip
+
+# Unzip
+unzip sejda-console-2.13-bin.zip
+
+# Run your first PDF task
+./sejda-console-2.13/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
+```
+
+**Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
 
 # Getting started with Java API
 
