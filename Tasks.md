@@ -1,5 +1,3 @@
-#Tasks
-
 ## 1) List of available tasks in sejda-console Basic
 
 ### Split by pages
