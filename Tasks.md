@@ -1,93 +1,104 @@
-## 1) List of available tasks in sejda-console Basic
+# List of available tasks in Sejda Console
 
 ### Split by pages
-
-Split specific page ranges into a separate document.
+Splits a PDF file at a selected set of page numbers, retaining or discarding the PDF outline (bookmarks).
 
 ### Simple split
-
-Split every page, or every odd page, or every even page into a separate document.
+Splits a PDF file at a predefined set of page numbers (all, odd pages, even pages), retaining or discarding the PDF outline (bookmarks).
 
 ### Split by size
-
-Split into multiple smaller documents with specific file sizes.
+Splits a PDF file in files of the selected size (roughly), retaining or discarding the PDF outline (bookmarks).
 
 ### Split by every X pages
+Splits a PDF file into documents of X pages, retaining or discarding the PDF outline (bookmarks).
 
-Split into multiple smaller documents each containing X pages.
-
-### Split by bookmarks (outline, table of contents)
-
-Split chapters to separate documents based on the bookmarks in the table of contents.
+### Split by bookmarks (outline, table of contents) level
+Splits a PDF file at pages which are destinations of outline elements in the document outline (bookmarks) at the specified level (optionally matching a provided regular expression).
 
 ### Merge
-
-Join multiple documents into one PDF file
+Merge PDF files, creates a single output PDF document composed by the selected pages of each input document taken in the given order. It allows pages selection to merge only selected pages, acro forms merge policy, outline merge policy and table of contents generation.
 
 ### Alternate mix
-
-Mixes pages from 2 or more documents, alternating between them
+Given a collection of PDF files, it creates a single output PDF document taking pages alternatively from inputs. Pages can be taken in straight or reverse order and using a configurable step (number of pages before the process switches from a file to the other).
 
 ### Extract pages from PDF
-
-Get a new document containing only a subset of pages from original document.
+Extract pages from a PDF file creating a new one containing only the selected pages. Page selection can be done using a predefined set of pages (odd, even) or as sets of ranges (from page x to y).
 
 ### Rotate pages
+Apply page rotation to a collection of PDF files. Rotation can be applied to a specified set of pages or to a predefined set (all, even pages, odd pages)
 
-## 2) List of available tasks in sejda-console PRO
+### Encrypt
+Given a collection of PDF files, applies the selected permission using the selected encryption algorithm (RC4 128, AES 128 or AES 256) and the provided owner and user password.
 
-### Split down the middle
+### Decrypt
+Given a collection of encrypted PDF files and their owner password, creates a decrypted version of each of them.
 
-Extract separate documents when specific text changes from page to page.
+### Set PDF viewer preferences
+Applies selected viewer preferences to a collection of PDF files.
 
-### Crop
+### Set page labels
+Given a collection of PDF files, applies the selected page labels as defined in the PDF 32000-1:2008, chapter 12.4.2.
 
-Trim PDF margins, change PDF page size
+### Watermark
+Stamps a watermark image on multiple PDF documents.
 
-### Extract text from PDF
-
-### Decrypt PDF
-
-Unprotect file removing permissions and password from PDF files
+### Scale
+Scale pages or pages content of multiple PDF documents.
 
 ### Set metadata
+Apply new metadata (title, author, subject, keywords) to an input PDF file.
 
-### Encrypt PDF
-
-Protect documents with password and permissions
-
-### Set viewer preferences
-### Set pages label
 ### Set pages transition
+Given a PDF file, applies the selected pages transitions (to use the document as a slide show presentation) as defined in the PDF 32000-1:2008, chapter 12.4.4.
+
 ### Unpack attachments
-### PDF to single TIFF image
-### PDF to multiple TIFF images
+Extracts all the attachments of a given collection of PDF files.
+
+### PDF to TIFF image (single)
+Converts a PDF file to a single TIFF image (TIFF format supports multiple images written to a single file).
+
+### PDF to TIFF image (multiple)
+Converts a PDF file to multiple TIFF images (one image per page).
 
 ### PDF to JPG
+Converts a PDF file to multiple JPG images (one image per page).
 
-Converts PDF pages to JPG images
-
-### Set header or footer on PDF
-
-Applies page numbers or text labels to PDF pages
+### Set header or footer
+Adds a header or a footer to a collection of PDF files.
 
 ### Combine and reorder
-
-Combines multiple PDF documents, reordering pages.
-
-### Compress a PDF
-
-Reduces the size of PDF documents
+Combines multiple PDF files reordering the pages if required.
 
 ### Extract by outline level
+Extract chapters to separate files based on the bookmarks in the outline at a given level (optionally filtered by a given regex).
+
 ### Add back pages
-### Collection of attachments (Portfolio)
+Takes one or more pages from a PDF file and adds them to one or more PDF files after each ‘n’ pages.
+
+### Attachments collection (Portfolio)
+Creates a portfolio/collection of attachments as defined in the PDF 32000-1:2008, chapter 12.3.5.
+
+
+# List of additional tasks in Sejda Console Pro
+
+### Split down the middle
+Splits a PDF pages in two, either vertically or horizontally, reordering pages if necessary.
+
+### Crop
+Given a PDF file and a set of rectangular boxes, creates a single output PDF file where pages are cropped according to the input rectangular boxes. Input boxes are set as mediabox and cropbox on the resulting document pages.
+
+### Split by text
+Splits a PDF file by text content, extracting separate files when specific text changes from page to page.
+
+### Extract text
+Given a collection of PDF files, it creates a collection of text files containing text extracted from them.
+
+### Extract text by pages
+Extracts text from a PDF file creating a text file for each page.
+
+### PDF compress
+Compress PDF by removing unused or unnecessary objects, optimizing images resources by reducing their dpi, size and/or quality.
+
 ### Nup
+Composes multiple PDF pages (4, 8, 16, 32) per sheet per paper. A5 plan as 4-up on A3 or A4 2-up on A3.
 
-Print multiple pages per sheet per paper. A5 plan as 4-up on A3 or A4 2-up on A3.
-
-### Add watermark
-
-Add image or text watermark to PDF documents.
-
-### Scale PDF
