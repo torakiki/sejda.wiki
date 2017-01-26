@@ -13,9 +13,9 @@ unzip sejda-console-2.13-bin.zip
 
 **Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
 
-# Getting started with Java API
+# Getting started with sejda-sdk
 
-Add the Sejda library dependency to your Maven project:
+Add the Sejda Java library dependency to your Maven project:
 
 ```
 <properties>
