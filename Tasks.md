@@ -102,3 +102,5 @@ Compress PDF by removing unused or unnecessary objects, optimizing images resour
 ### Nup
 Composes multiple PDF pages (4, 8, 16, 32) per sheet per paper. A5 plan as 4-up on A3 or A4 2-up on A3.
 
+### Repair
+Repairs corrupt PDF files fixing their internal structure where possible.
