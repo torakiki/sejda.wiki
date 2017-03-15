@@ -2,13 +2,13 @@
 
 ```
 # Download sejda-console
-wget https://github.com/torakiki/sejda/releases/download/v2.13/sejda-console-2.13-bin.zip
+wget https://github.com/torakiki/sejda/releases/download/v3.0.0.M25/sejda-console-3.0.0.M25-bin.zip
 
 # Unzip
-unzip sejda-console-2.13-bin.zip
+unzip sejda-console-3.0.0.M25-bin.zip
 
 # Merge 2 PDF documents
-./sejda-console-2.13/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
+./sejda-console-3.0.0.M25/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
 ```
 
 **Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
@@ -19,7 +19,7 @@ Add the Sejda SDK Java library dependency to your Maven project:
 
 ```
 <properties>
-	<sejda.version>3.0.0.M1-SNAPSHOT</sejda.version>
+	<sejda.version>3.0.0.M25</sejda.version>
 </properties>
 
 <!-- sejda is hosted on bintray -->
@@ -42,17 +42,25 @@ Add the Sejda SDK Java library dependency to your Maven project:
 </dependency>
 ```
 
-We'll next write a simple class that splits a PDF document by text.
+We'll next write a simple class that splits a PDF document by pages: `1-10`, `11-20` and `21-end`.
 
 ```
 public final class SampleCode {
 
   public static void main(String[] args) {
-    int top = 10, left = 20, width = 300, height = 400;
-    TopLeftRectangularBox textArea = new TopLeftRectangularBox(top, left, width, height);
-    SplitByTextContentParameters params = new SplitByTextContentParameters(textArea);
-    params.addSource(PdfFileSource.newInstanceNoPassword(new File("/Users/edi/Desktop/input.pdf")));
-    params.setOutput(new DirectoryTaskOutput(new File("/Users/edi/Desktop")));
+    // configure the split by pages task
+    SplitByPagesParameters taskParameters = new SplitByPagesParameters();
+
+    // which file should be split
+    taskParameters.setSource(PdfFileSource.newInstanceNoPassword(new File("/Users/edi/Desktop/test.pdf")));
+
+    // split at pages 10 and 20
+    taskParameters.addPage(10);
+    taskParameters.addPage(20);
+
+    // where to output PDF document results
+    taskParameters.setOutput(new DirectoryTaskOutput(new File("/Users/edi/Desktop")));
+
 
     TaskExecutionService executionService = new DefaultTaskExecutionService();
     executionService.execute(params);
