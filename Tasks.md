@@ -104,3 +104,6 @@ Composes multiple PDF pages (4, 8, 16, 32) per sheet per paper. A5 plan as 4-up 
 
 ### Repair
 Repairs corrupt PDF files fixing their internal structure where possible.
+
+### Convert to grayscale
+Converts PDF files to grayscale.
