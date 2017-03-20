@@ -20,7 +20,7 @@ A basic usage example:
 ## Is Sejda SDK free?
 The open source version of Sejda SDK (`sejda-console` and `sejda-sdk-api`) can be used for free in projects complying with the [AGPLv3](https://www.gnu.org/licenses/agpl-3.0.en.html) open source license. It is suitable for developers who share their application source code with the open source community as free software under an [AGPLv3](https://www.gnu.org/licenses/agpl-3.0.en.html) compatible license.
 
-Sejda SDK PRO [commercial license](https://github.com/torakiki/sejda/wiki/Commercial-license---Sejda-SDK-PRO) allows you to use Sejda (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and are suitable for those who do not wish to share their application source code under an AGPLv3 compatible license.
+Sejda SDK PRO [commercial license](https://github.com/torakiki/sejda/wiki/Commercial-license) allows you to use Sejda (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and are suitable for those who do not wish to share their application source code under an AGPLv3 compatible license.
 
 ## What are Sejda SDK PRO and Sejda SDK Enterprise?
 They are commercial products allowing you to use Sejda SDK (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and providing dedicated priority support.
