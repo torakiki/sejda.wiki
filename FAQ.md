@@ -22,9 +22,6 @@ The open source version of Sejda SDK (`sejda-console` and `sejda-sdk-api`) can b
 
 Sejda SDK PRO [commercial license](https://github.com/torakiki/sejda/wiki/Commercial-license) allows you to use Sejda (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and are suitable for those who do not wish to share their application source code under an AGPLv3 compatible license.
 
-## What are Sejda SDK PRO and Sejda SDK Enterprise?
-They are commercial products allowing you to use Sejda SDK (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and providing dedicated priority support.
-
 ## What is sejda-console-pro?
 It is a command line tool available with Sejda SDK Pro and Sejda SDK Enterprise that extends the `sejda-console` with the following tasks:
 
@@ -34,11 +31,6 @@ It is a command line tool available with Sejda SDK Pro and Sejda SDK Enterprise 
 * split down the middle
 * extract text
 * nup
-
-## What is the difference between Sejda SDK Pro and Sejda SDK Enterprise?
-Sejda SDK Pro allows you to choose and use only **one** of the available Sejda SDK tasks. There is no limit to the number of installations, servers, environments or executions within your organization but you are allowed to use only the one task you selected.
-
-Sejda SDK Enterprise is pretty much the same as Sejda SDK Pro but allows you to choose and use more then one Sejda SDK task.
 
 ## What is a task in Sejda SDK domain?
 A Sejda SDK task is one of the available PDF documents manipulations: merge, split by bookmarks, split by pages, crop, etc are tasks. See the [complete list](https://github.com/torakiki/sejda/wiki/Tasks).
