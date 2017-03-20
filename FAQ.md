@@ -22,8 +22,8 @@ The open source version of Sejda SDK (`sejda-console` and `sejda-sdk-api`) can b
 
 Sejda SDK PRO [commercial license](https://github.com/torakiki/sejda/wiki/Commercial-license---Sejda-SDK-PRO) allows you to use Sejda (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and are suitable for those who do not wish to share their application source code under an AGPLv3 compatible license.
 
-## What are Sejda SDK Pro and Sejda SDK Enterprise?
-They are commercial licenses allowing you to use Sejda (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and providing dedicated priority support.
+## What are Sejda SDK PRO and Sejda SDK Enterprise?
+They are commercial products allowing you to use Sejda SDK (`sejda-console-pro` and `sejda-sdk-api`) in closed source, proprietary environment and providing dedicated priority support.
 
 ## What is sejda-console-pro?
 It is a command line tool available with Sejda SDK Pro and Sejda SDK Enterprise that extends the `sejda-console` with the following tasks:
