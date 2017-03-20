@@ -44,5 +44,4 @@ Sejda SDK Enterprise is pretty much the same as Sejda SDK Pro but allows you to 
 A Sejda SDK task is one of the available PDF documents manipulations: merge, split by bookmarks, split by pages, crop, etc are tasks. See the [complete list](https://github.com/torakiki/sejda/wiki/Tasks).
 
 ## Does Sejda SDK implement the PDF specification?
-Sejda SDK uses [SAMBox](https://github.com/torakiki/sambox) for low level PDF document processing. [SAMBox](https://github.com/torakiki/sambox) is a [PDFBox](https://pdfbox.apache.org/) fork that we modified and maintain, as PDF engine for most of the tasks. [ICEpdf](http://www.icesoft.org/java/projects/ICEpdf/overview.jsf) can be alternatively used for PDF to image conversion tasks. 
-
+Sejda SDK uses [SAMBox](https://github.com/torakiki/sambox) for low level PDF document processing. [SAMBox](https://github.com/torakiki/sambox) is a [PDFBox](https://pdfbox.apache.org/) fork that we modified and maintain, as PDF engine for most of the tasks.
