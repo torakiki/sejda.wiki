@@ -15,52 +15,68 @@ unzip sejda-console-3.0.0.M25-bin.zip
 
 # Getting started with sejda-sdk-api
 
-Add the Sejda SDK Java library dependency to your Maven project:
+Add the Sejda SDK to your Maven project:
 
 ```
 <properties>
-	<sejda.version>3.0.0.M25</sejda.version>
+	<sejda.version>3.0.0</sejda.version>
 </properties>
 
-<!-- sejda is hosted on bintray -->
 <repositories>
+        <!-- sejda OSS -->
 	<repository>
-		<id>bintray sejda</id>
+		<id>sejda OSS</id>
 		<url>http://dl.bintray.com/sejdapdf/maven</url>
+	</repository>
+       <!-- sejda PRO -->
+	<repository>
+		<id>sejda PRO</id>
+		<url>http://mvn.sejda.org/</url>
 	</repository>
 </repositories>
 
+<!-- sejda OSS -->
+<dependency>
+  <groupId>org.sejda</groupId>
+  <artifactId>sejda-core</artifactId>
+  <version>${sejda.version}</version>
+</dependency>
 <dependency>
   <groupId>org.sejda</groupId>
   <artifactId>sejda-sambox</artifactId>
   <version>${sejda.version}</version>
 </dependency>
+
+<!-- sejda PRO -->
 <dependency>
   <groupId>org.sejda</groupId>
-  <artifactId>sejda-icepdf</artifactId>
+  <artifactId>sejda-core-pro</artifactId>
+  <version>${sejda.version}</version>
+</dependency>
+<dependency>
+  <groupId>org.sejda</groupId>
+  <artifactId>sejda-sambox-pro</artifactId>
   <version>${sejda.version}</version>
 </dependency>
 ```
 
-We'll next write a simple class that splits a PDF document by pages: `1-10`, `11-20` and `21-end`.
+We'll next write a simple class that splits a PDF document by text.
 
 ```
 public final class SampleCode {
 
   public static void main(String[] args) {
-    // configure the split by pages task
-    SplitByPagesParameters taskParameters = new SplitByPagesParameters();
+   // configure the split by text task
+   // text area boundaries
+   TopLeftRectangularBox textArea = new TopLeftRectangularBox(10, 20, 100, 200);
+   SplitByTextContentParameters taskParameters = new SplitByTextContentParameters(textArea);
 
-    // which file should be split
-    taskParameters.setSource(PdfFileSource.newInstanceNoPassword(new File("/Users/edi/Desktop/test.pdf")));
+   // inputs
+   taskParameters.addSource(PdfFileSource.newInstanceNoPassword(new File("/Users/edi/Desktop/test.pdf")));
 
-    // split at pages 10 and 20
-    taskParameters.addPage(10);
-    taskParameters.addPage(20);
-
-    // where to output PDF document results
-    taskParameters.setOutput(new DirectoryTaskOutput(new File("/Users/edi/Desktop")));
-
+   // where to output PDF document results
+   taskParameters.setExistingOutputPolicy(ExistingOutputPolicy.OVERWRITE);
+   taskParameters.setOutput(new FileOrDirectoryTaskOutput(new File("/tmp/output2")));
 
     TaskExecutionService executionService = new DefaultTaskExecutionService();
     executionService.execute(params);
