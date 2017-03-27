@@ -15,7 +15,45 @@ unzip sejda-console-3.0.0.M25-bin.zip
 
 # Getting started with sejda-sdk-api
 
-Add the Sejda SDK to your Maven project:
+Add the Sejda SDK PRO dependency to your Maven project:
+
+```
+<properties>
+	<sejda.version>3.0.2</sejda.version>
+</properties>
+
+<repositories>
+       <!-- sejda PRO -->
+       <!-- Add credentials to your ~/.m2/settings.xml -->
+       <!--
+
+	<server>
+		<id>mvn.sejda.com</id>
+		<username>your-sejda-pro-username</username>
+		<password>your-sejda-pro-password</password>
+	</server>
+        -->
+
+	<repository>
+		<id>mvn.sejda.com</id>
+		<url>http://mvn.sejda.com/artifactory/libs-release</url>
+	</repository>
+</repositories>
+
+<!-- sejda PRO -->
+<dependency>
+  <groupId>org.sejda</groupId>
+  <artifactId>sejda-core-pro</artifactId>
+  <version>${sejda.version}</version>
+</dependency>
+<dependency>
+  <groupId>org.sejda</groupId>
+  <artifactId>sejda-sambox-pro</artifactId>
+  <version>${sejda.version}</version>
+</dependency>
+```
+
+The Sejda SDK OSS setup:
 
 ```
 <properties>
@@ -28,11 +66,6 @@ Add the Sejda SDK to your Maven project:
 		<id>sejda OSS</id>
 		<url>http://dl.bintray.com/sejdapdf/maven</url>
 	</repository>
-       <!-- sejda PRO -->
-	<repository>
-		<id>sejda PRO</id>
-		<url>http://mvn.sejda.org/</url>
-	</repository>
 </repositories>
 
 <!-- sejda OSS -->
@@ -44,18 +77,6 @@ Add the Sejda SDK to your Maven project:
 <dependency>
   <groupId>org.sejda</groupId>
   <artifactId>sejda-sambox</artifactId>
-  <version>${sejda.version}</version>
-</dependency>
-
-<!-- sejda PRO -->
-<dependency>
-  <groupId>org.sejda</groupId>
-  <artifactId>sejda-core-pro</artifactId>
-  <version>${sejda.version}</version>
-</dependency>
-<dependency>
-  <groupId>org.sejda</groupId>
-  <artifactId>sejda-sambox-pro</artifactId>
   <version>${sejda.version}</version>
 </dependency>
 ```
