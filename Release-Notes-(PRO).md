@@ -17,7 +17,8 @@ There are the release notes for Sejda PRO. Looking for [Sejda OSS release notes]
   + n-up
   + repair
 
-- Improvements to underlying low level PDF parsing engine, SAMBox.
+- Improvements to underlying low level PDF parsing engine, _SAMBox_.
 - Support for single file output for tasks that also work in batch mode (`FileOrDirectoryTaskOutput`).
-- 'Rename' existing output policy, that renames output files that already exist
+- _Rename_ existing output policy, that renames output files that already exist
 default sejda.xml configuration file provided
+- _Compress_ task gets a new option to convert all images to grayscale.
