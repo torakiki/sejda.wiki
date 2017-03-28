@@ -2,13 +2,13 @@
 
 ```
 # Download sejda-console
-wget https://github.com/torakiki/sejda/releases/download/v3.0.0.M25/sejda-console-3.0.0.M25-bin.zip
+wget https://github.com/torakiki/sejda/releases/download/v3.0.3/sejda-console-3.0.3-bin.zip
 
 # Unzip
-unzip sejda-console-3.0.0.M25-bin.zip
+unzip sejda-console-3.0.3-bin.zip
 
 # Merge 2 PDF documents
-./sejda-console-3.0.0.M25/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
+./sejda-console-3.0.3/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
 ```
 
 **Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
@@ -21,7 +21,7 @@ Add the Sejda SDK PRO dependency to your Maven project:
 
 ```
 <properties>
-	<sejda.version>3.0.2</sejda.version>
+	<sejda.version>3.0.3</sejda.version>
 </properties>
 
 <repositories>
@@ -61,7 +61,7 @@ Add the Sejda SDK OSS dependency to your Maven project:
 
 ```
 <properties>
-	<sejda.version>3.0.0</sejda.version>
+	<sejda.version>3.0.3</sejda.version>
 </properties>
 
 <repositories>
