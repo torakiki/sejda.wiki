@@ -15,6 +15,8 @@ unzip sejda-console-3.0.0.M25-bin.zip
 
 # Getting started with sejda-sdk-api
 
+## Sejda SDK PRO
+
 Add the Sejda SDK PRO dependency to your Maven project:
 
 ```
@@ -53,7 +55,9 @@ Add the Sejda SDK PRO dependency to your Maven project:
 </dependency>
 ```
 
-The Sejda SDK OSS setup:
+## Sejda SDK OSS
+
+Add the Sejda SDK OSS dependency to your Maven project:
 
 ```
 <properties>
