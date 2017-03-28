@@ -1,5 +1,3 @@
-# Release Notes (PRO)
-
 There are the release notes for Sejda PRO. Looking for [Sejda OSS release notes](github.com/torakiki/sejda/releases/)?
 
 # 3.0.3
