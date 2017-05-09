@@ -1,4 +1,4 @@
-# List of available tasks in Sejda Console
+# List of available tasks in Sejda SDK
 
 ### Split by pages
 Splits a PDF file at a selected set of page numbers, retaining or discarding the PDF outline (bookmarks).
@@ -79,7 +79,7 @@ Takes one or more pages from a PDF file and adds them to one or more PDF files a
 Creates a portfolio/collection of attachments as defined in the PDF 32000-1:2008, chapter 12.3.5.
 
 
-# List of additional tasks in Sejda Console Pro
+# List of additional tasks in Sejda SDK Pro
 
 ### Split down the middle
 Splits a PDF pages in two, either vertically or horizontally, reordering pages if necessary.
