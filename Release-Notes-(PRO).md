@@ -1,12 +1,87 @@
-There are the release notes for Sejda PRO. Looking for [Sejda OSS release notes](https://github.com/torakiki/sejda/releases/)?
+These are the release notes for Sejda SDK Pro. Do you want to know what's going on with the open source [Sejda SDK](https://github.com/torakiki/sejda/releases/)?
+
+# 3.1.2
+- Upgraded Sejda SDK
+# 3.2.1
+- Avoid OoutOfMemory when compressing files with very large images
+
+# 3.1.3
+- Redact engine avoid crash in case no match is found
+
+# 3.1.2
+- Upgraded Sejda SDK
+
+# 3.1.1
+- Upgraded Sejda SDK
+
+# 3.1.0.3
+- Grayscale convert task: Don't convert white to black, even when used in text
+
+# 3.1.0.2
+- Grayscale convert task: should be able to skip images and only grayscale text
+- Grayscale convert task: for offset printing scenario, convert text to all black instead of grayscale
+
+# 3.1.0.1
+- Allow replacement text to be at a different location than redacted
+
+# 3.1
+- Enabled console validation
+- Upgraded Sejda SDK
+
+# 3.0.18
+- Upgraded Sejda SDK
+
+# 3.0.17
+- Upgraded Sejda SDK
+
+# 3.0.16
+- Upgraded Sejda SDK
+
+# 3.0.15
+- Upgraded Sejda SDK
+
+# 3.0.14
+- Crop bugfix java.lang.IllegalStateException
+- Upgraded Sejda SDK
+
+# 3.0.13.1
+- Handling of transparency groups
+
+# 3.0.13
+- Upgraded Sejda SDK
+
+# 3.0.12
+- Upgraded Sejda SDK
+
+# 3.0.11
+- Upgraded Sejda SDK
+
+# 3.0.10
+- Upgraded Sejda SDK
+
+# 3.0.9
+- Upgraded Sejda SDK
+
+# 3.0.8
+- Upgraded Sejda SDK
+
+# 3.0.7
+- Upgraded Sejda SDK
+
+# 3.0.6
+- Upgraded Sejda SDK
+
+# 3.0.5
+- Upgraded Sejda SDK
+
+# 3.0.4
+- Upgraded Sejda SDK
 
 # 3.0.3
-
 - Added font support for Telugu and Bengali languages
 - Form fields related bugfixes
 
 # 3.0.0
-
 - Tasks moved from OSS:
   + compress 
   + crop
