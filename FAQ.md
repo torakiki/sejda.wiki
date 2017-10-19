@@ -4,7 +4,7 @@
 Sejda SDK is an open source task oriented PDF editor and SDK library. It can merge, split, compress, crop, rotate, watermark PDF documents. See [complete list of tasks](https://github.com/torakiki/sejda/wiki/Tasks).
 
 ## What are the system requirements?
-Sejda SDK is written in Java and requires a `Java Runtime Environment` 1.8 or above. It is multiplaform and can be used on Windows, Linux and Mac (or any platform where a `JRE` 1.8 is available)
+Sejda SDK is written in Java and requires a `Java Runtime Environment` 1.8. It is multiplaform and can be used on Windows, Linux and Mac (or any platform where a `JRE` 1.8 is available)
 
 ## How do I use Sejda SDK?
 ### Sejda console
