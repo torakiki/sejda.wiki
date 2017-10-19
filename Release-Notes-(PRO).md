@@ -1,7 +1,51 @@
-These are the release notes for Sejda SDK Pro. Do you want to know what's going on with the open source [Sejda SDK](https://github.com/torakiki/sejda/releases/)?
+These are the release notes for Sejda SDK Pro. Do you want to know what's going on with the open source [Sejda SDK](https://github.com/torakiki/sejda/commits/master)?
 
-# 3.1.2
+# 3.2.29
+- SplitDownTheMiddle task: adjust annotations rectangle
 - Upgraded Sejda SDK
+
+# 3.2.26
+- Crop task: fixed crash in case of batch input
+- Upgraded Sejda SDK
+
+# 3.2.24.1
+- Crop task: fixed incorrect calculation in case of rotated and already cropped files
+
+# 3.2.24
+- Grayscale convert task: fixed incorrect handling of uncoloured tiling pattern
+- Upgraded Sejda SDK
+
+# 3.2.22
+- OptimizeTask: improved form xobjects unused resources detection
+- Upgraded Sejda SDK
+
+# 3.2.19
+- Upgraded Sejda SDK
+
+# 3.2.17
+- OptimizeTask: improved form xobjects optimization
+
+# 3.2.14
+- Adds support for color and italics when replacing text
+
+# 3.2.13
+- Upgraded Sejda SDK
+
+# 3.2.12.2
+- Extract by text should fail if it extracts only some blanks
+
+# 3.2.12.1
+- Better file existence check
+
+# 3.2.11
+- OptimizeTask: better handling of cases where the compression did not have the desired effect
+
+# 3.2.8
+- Upgraded Sejda SDK
+
+# 3.2.3
+- Upgraded Sejda SDK
+
 # 3.2.1
 - Avoid OoutOfMemory when compressing files with very large images
 
