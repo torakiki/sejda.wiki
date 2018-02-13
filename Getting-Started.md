@@ -2,13 +2,13 @@
 
 ```
 # Download sejda-console
-wget https://github.com/torakiki/sejda/releases/download/v3.0.3/sejda-console-3.0.3-bin.zip
+wget https://github.com/torakiki/sejda/releases/download/v3.2.47/sejda-console-3.2.47-bin.zip
 
 # Unzip
-unzip sejda-console-3.0.3-bin.zip
+unzip sejda-console-3.2.47-bin.zip
 
 # Merge 2 PDF documents
-./sejda-console-3.0.3/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
+./sejda-console-3.2.47/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
 ```
 
 **Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
