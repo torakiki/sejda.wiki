@@ -11,7 +11,7 @@ Example: `[FILENUMBER##]` generates _01.pdf_, _02.pdf_, etc.
 
 Example: `[BASENAME]-[FILENUMBER]` you can combine to generate _filename-1.pdf_, _filename-2.pdf_, etc.
 
-Full example: sejda-console.bat splitbysize -s 2621440 -j overwrite -p [BASENAME]-[FILENUMBER] -f input.pdf -o c:/temp/
+Full example: `sejda-console.bat splitbysize -s 2621440 -j overwrite -p [BASENAME]-[FILENUMBER] -f input.pdf -o c:/temp/`
 
 Another trivial example is prefixing each document with the page number, when splitting.
 
