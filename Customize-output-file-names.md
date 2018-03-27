@@ -1,9 +1,22 @@
 Special keywords can be used as placeholders in the output file names, to be replaced with dynamic values during the execution.
 
-A trivial example is prefixing each document with the page number, when splitting.
+A trivial example is using a consecutive file number when splittin.
+
+### [FILENUMBER]
+A reference to the current file number that it's being generated.
+
+Example: `[FILENUMBER###]` will generate filesnames like _001.pdf_, _002.pdf_.
+
+Example: `[FILENUMBER##]` generates _01.pdf_, _02.pdf_, etc.
+
+Example: `[BASENAME]-[FILENUMBER]` you can combine to generate _filename-1.pdf_, _filename-2.pdf_, etc.
+
+Full example: sejda-console.bat splitbysize -s 2621440 -j overwrite -p [BASENAME]-[FILENUMBER] -f input.pdf -o c:/temp/
+
+Another trivial example is prefixing each document with the page number, when splitting.
 
 ### [CURRENTPAGE]
-A reference to the current page number in the input document
+A reference to the current page number processed in the input document
 
 Example: `[CURRENTPAGE###]` will generate filesnames like _001.pdf_, _002.pdf_.
 
