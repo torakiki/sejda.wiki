@@ -96,7 +96,7 @@ The exclusions of warranties, indemnification obligations and liability limitati
 
 # Governing Law
 
-This EULA is subject to, and will be governed by and construed in accordance with the substantive laws in force of the country of Netherlands whose courts shall have exclusive jurisdiction over disputes arising hereunder.
+This EULA will be governed by and construed in accordance with the applicable laws of the Netherlands. If you have a complaint, please let us know and we'll respond quickly. Disputes will be submitted to the competent court in Amsterdam, Netherlands.
 
 # Severability
 
