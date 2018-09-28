@@ -7,6 +7,12 @@ wget https://github.com/torakiki/sejda/releases/download/v3.2.47/sejda-console-3
 # Unzip
 unzip sejda-console-3.2.47-bin.zip
 
+# List all available tasks
+./sejda-console-3.2.47/bin/sejda-console
+
+# See command line options for a task (eg: split by pages)
+./sejda-console-3.2.47/bin/sejda-console -h splitbypages
+
 # Merge 2 PDF documents
 ./sejda-console-3.2.47/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
 ```
