@@ -1,13 +1,13 @@
 ## Sejda SDK PRO
 # End User’s Software License Agreement
-The software that is subject to this End User’s Software License Agreement (“EULA”, “Agreement”) is the Sejda SDK PRO software (the “Software”). This EULA is a legally binding agreement between the end user (the “Licensee” or “you”) and Sejda BV (the “Licensor”) pursuant to which the Licensor license the use of the Software to the Licensee. If you are agreeing to this EULA not as an individual but on behalf of your company, then “Licensee” or “you” means your company, and you are binding your company to this EULA. 
+The software that is subject to this End User’s Software License Agreement (“EULA”, “Agreement”) is the Sejda SDK PRO software (the “Software”). This EULA is a legally binding agreement between the end user (the “Licensee” or “you”) and [LicensorCompanyName] (the “Licensor”) pursuant to which the Licensor license the use of the Software to the Licensee. If you are agreeing to this EULA not as an individual but on behalf of your company, then “Licensee” or “you” means your company, and you are binding your company to this EULA. 
 
 Any installing, accessing, or using the Software by you (the “Licensee”) constitutes Licensee’s acceptance of, and promise to comply with, all of the terms and conditions of this EULA. 
 
 # Definitions
 _Sejda SDK PRO_ (the “Software”): means the Sejda SDK PRO software and includes: 
 
-1) all its components (sejda-console, sejda-conversion, sejda-core, sejda-image-writers, sejda-model, sejda-sambox, sejda-console-pro, sejda-core-pro, sejda-model-pro, sejda-sambox-pro) developed and licensed by Sejda BV; 
+1) all its components (sejda-console, sejda-conversion, sejda-core, sejda-image-writers, sejda-model, sejda-sambox, sejda-console-pro, sejda-core-pro, sejda-model-pro, sejda-sambox-pro) developed and licensed by Licensor; 
 
 2) any revisions, updates and/or upgrades thereto; 
 
