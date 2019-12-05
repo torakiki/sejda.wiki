@@ -1,20 +1,22 @@
 # Getting started with sejda-console
 
 ```
+# Install a Java Runtime Environment
+
 # Download sejda-console
-wget https://github.com/torakiki/sejda/releases/download/v3.2.47/sejda-console-3.2.47-bin.zip
+wget https://github.com/torakiki/sejda/releases/download/v3.2.85/sejda-console-3.2.85-bin.zip
 
 # Unzip
-unzip sejda-console-3.2.47-bin.zip
+unzip sejda-console-*-bin.zip
 
 # List all available tasks
-./sejda-console-3.2.47/bin/sejda-console
+./sejda-console-*/bin/sejda-console
 
 # See command line options for a task (eg: split by pages)
-./sejda-console-3.2.47/bin/sejda-console -h splitbypages
+./sejda-console-*/bin/sejda-console -h splitbypages
 
 # Merge 2 PDF documents
-./sejda-console-3.2.47/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
+./sejda-console-*/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
 ```
 
 **Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
@@ -27,7 +29,7 @@ Add the Sejda SDK PRO dependency to your Maven project:
 
 ```
 <properties>
-	<sejda.version>3.0.3</sejda.version>
+	<sejda.version>3.2.85</sejda.version>
 </properties>
 
 <repositories>
@@ -71,7 +73,7 @@ Add the Sejda SDK OSS dependency to your Maven project:
 
 ```
 <properties>
-	<sejda.version>3.0.3</sejda.version>
+	<sejda.version>3.2.85</sejda.version>
 </properties>
 
 <repositories>
