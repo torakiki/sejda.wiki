@@ -1,27 +1,26 @@
-# Getting started with sejda-console
+# Getting started with sejda-console-pro
 
 ```
-# Install a Java Runtime Environment
+# Install a Java Runtime Environment version 8
 
-# Download sejda-console
-wget https://github.com/torakiki/sejda/releases/download/v3.2.85/sejda-console-3.2.85-bin.zip
+# Download sejda-console-pro
 
 # Unzip
-unzip sejda-console-*-bin.zip
+unzip sejda-console-pro-*-bin.zip
 
 # List all available tasks
-./sejda-console-*/bin/sejda-console
+./sejda-console-*/bin/sejda-console-pro
 
 # See command line options for a task (eg: split by pages)
-./sejda-console-*/bin/sejda-console -h splitbypages
+./sejda-console-*/bin/sejda-console-pro -h splitbypages
 
 # Merge 2 PDF documents
-./sejda-console-*/bin/sejda-console merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
+./sejda-console-*/bin/sejda-console-pro merge --files /Users/edi/Desktop/test.pdf /Users/edi/Desktop/test1.pdf --output /Users/edi/Desktop/merged.pdf
 ```
 
 **Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
 
-# Getting started with sejda-sdk-api
+# Getting started with sejda-sdk-api-pro
 
 ## Sejda SDK PRO
 
@@ -29,7 +28,7 @@ Add the Sejda SDK PRO dependency to your Maven project:
 
 ```
 <properties>
-	<sejda.version>3.2.85</sejda.version>
+	<sejda.version>4.0.0</sejda.version>
 </properties>
 
 <repositories>
