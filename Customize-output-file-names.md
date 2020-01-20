@@ -33,6 +33,11 @@ It is replaced with original name of the input document, without the extension.
 
 Example: `[CURRENTPAGE]_[BASENAME]` would generate _1_input-file.pdf_, _3_input-file.pdf_, etc.
 
+### [TOTAL_FILESNUMBER]
+Replaced by the total number of generated PDF files.
+
+Example: If the task created a total of 12 PDF files, `[FILENUMBER]_of_[TOTAL_FILESNUMBER]` generates 1_of_12.pdf, 2_of_12.pdf, etc
+
 ### [BOOKMARK_NAME]
 This pattern is replaced by current bookmark's name. Only applicable when splitting by bookmarks.
 
