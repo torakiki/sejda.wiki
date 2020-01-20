@@ -7,7 +7,7 @@ Any installing, accessing, or using the Software by you (the “Licensee”) con
 # Definitions
 _Sejda SDK PRO_ (the “Software”): means the Sejda SDK PRO software and includes: 
 
-1) all its components (sejda-console, sejda-conversion, sejda-core, sejda-image-writers, sejda-model, sejda-sambox, sejda-console-pro, sejda-core-pro, sejda-model-pro, sejda-sambox-pro) developed and licensed by Licensor; 
+1) all its components (sejda-console, sejda-conversion, sejda-core, sejda-fonts, sejda-image-writers, sejda-model, sejda-sambox, sejda-conversion-pro, sejda-console-pro, sejda-core-pro, sejda-fonts-pro, sejda-model-pro, sejda-sambox-pro) developed and licensed by Licensor; 
 
 2) any revisions, updates and/or upgrades thereto; 
 
