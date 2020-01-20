@@ -27,23 +27,11 @@ Extract pages from a PDF file creating a new one containing only the selected pa
 ### Rotate pages
 Apply page rotation to a collection of PDF files. Rotation can be applied to a specified set of pages or to a predefined set (all, even pages, odd pages)
 
-### Encrypt
-Given a collection of PDF files, applies the selected permission using the selected encryption algorithm (RC4 128, AES 128 or AES 256) and the provided owner and user password.
-
-### Decrypt
-Given a collection of encrypted PDF files and their owner password, creates a decrypted version of each of them.
-
 ### Set PDF viewer preferences
 Applies selected viewer preferences to a collection of PDF files.
 
 ### Set page labels
 Given a collection of PDF files, applies the selected page labels as defined in the PDF 32000-1:2008, chapter 12.4.2.
-
-### Watermark
-Stamps a watermark image on multiple PDF documents.
-
-### Scale
-Scale pages or pages content of multiple PDF documents.
 
 ### Set metadata
 Apply new metadata (title, author, subject, keywords) to an input PDF file.
@@ -63,21 +51,8 @@ Converts a PDF file to multiple TIFF images (one image per page).
 ### PDF to JPG
 Converts a PDF file to multiple JPG images (one image per page).
 
-### Set header or footer
-Adds a header or a footer to a collection of PDF files.
-
-### Combine and reorder
-Combines multiple PDF files reordering the pages if required.
-
 ### Extract by outline level
 Extract chapters to separate files based on the bookmarks in the outline at a given level (optionally filtered by a given regex).
-
-### Add back pages
-Takes one or more pages from a PDF file and adds them to one or more PDF files after each ‘n’ pages.
-
-### Attachments collection (Portfolio)
-Creates a portfolio/collection of attachments as defined in the PDF 32000-1:2008, chapter 12.3.5.
-
 
 # List of additional tasks in Sejda SDK Pro
 
@@ -107,3 +82,30 @@ Repairs corrupt PDF files fixing their internal structure where possible.
 
 ### Convert to grayscale
 Converts PDF files to grayscale.
+
+### Encrypt
+Given a collection of PDF files, applies the selected permission using the selected encryption algorithm (RC4 128, AES 128 or AES 256) and the provided owner and user password.
+
+### Decrypt
+Given a collection of encrypted PDF files and their owner password, creates a decrypted version of each of them.
+
+### Watermark
+Stamps a watermark image on multiple PDF documents.
+
+### Scale
+Scale pages or pages content of multiple PDF documents.
+
+### Set header or footer
+Adds a header or a footer to a collection of PDF files.
+
+### Combine and reorder
+Combines multiple PDF files reordering the pages if required.
+
+### Add back pages
+Takes one or more pages from a PDF file and adds them to one or more PDF files after each ‘n’ pages.
+
+### Attachments collection (Portfolio)
+Creates a portfolio/collection of attachments as defined in the PDF 32000-1:2008, chapter 12.3.5.
+
+### Images to PDF
+Convert image files into PDF
