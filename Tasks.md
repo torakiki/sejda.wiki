@@ -1,4 +1,4 @@
-# List of available tasks in Sejda SDK
+# List of tasks available in the open source version of Sejda SDK (`sejda-sdk-api`)
 
 ### Split by pages
 Splits a PDF file at a selected set of page numbers, retaining or discarding the PDF outline (bookmarks).
@@ -54,7 +54,7 @@ Converts a PDF file to multiple JPG images (one image per page).
 ### Extract by outline level
 Extract chapters to separate files based on the bookmarks in the outline at a given level (optionally filtered by a given regex).
 
-# List of additional tasks in Sejda SDK Pro
+# List of additional tasks available in the  commercial version of Sejda SDK (`sejda-sdk-api` and `sejda-console-pro`)
 
 ### Split down the middle
 Splits a PDF pages in two, either vertically or horizontally, reordering pages if necessary.
