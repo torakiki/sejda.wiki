@@ -20,7 +20,7 @@ unzip sejda-console-pro-*-bin.zip
 
 **Next**: Have a look at [all the available tasks](https://github.com/torakiki/sejda/wiki/Tasks).
 
-# Getting started with sejda-sdk-api-pro
+# Getting started with Sejda SDK
 
 ## Sejda SDK PRO
 
